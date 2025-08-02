@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Magic of M&M Cookies</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff8f2;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffcccb;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #5d2c02;
+        }
+
+        section {
+            padding: 30px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #b22222;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        footer {
+            background-color: #eee;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9em;
+        }
+
+        .fun-fact {
+            background-color: #fff0e6;
+            border-left: 4px solid #ffa07a;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The Magic of M&M Cookies</h1>
+        <p>Why these colorful delights are more than just dessert</p>
+    </header>
+
+    <section id="why-meaningful">
+        <h2>Why M&M Cookies Are Meaningful to Me</h2>
+        <ul>
+            <li>They taste amazing whether hot or cold</li>
+            <li>Delicious with ice cream, whipped cream, milk — or on their own</li>
+            <li>Quick and easy to bake, even on a whim</li>
+        </ul>
+    </section>
+
+    <section id="unique-qualities">
+        <h2>Unique Qualities of M&M Cookies</h2>
+        <ul>
+            <li>The sugar coating makes the chocolate more melt-resistant than traditional chips</li>
+            <li>Can be bought as a pack or customized directly into recipes</li>
+            <li>Stay fresh for weeks if stored properly</li>
+            <li>They’re bright, colorful, and visually inviting</li>
+        </ul>
+    </section>
+
+    <section id="fun-facts">
+        <h2>Interesting Facts and History of M&Ms</h2>
+        <div class="fun-fact">
+            <p>💡 Did you know? The concept of sugar-coated chocolate can be traced back to 18th-19th century France, where they were known as “crottes de lapin” — which means “rabbit droppings.”</p>
+        </div>
+        <div class="fun-fact">
+            <p>🛡️ M&Ms were invented in 1941 by Forrest Mars and Bruce Murrie for the U.S. military. They were designed to withstand heat without melting, making them ideal for soldiers’ food kits during World War II.</p>
+        </div>
+        <div class="fun-fact">
+            <p>🔤 The “M&M” name comes from the initials of their creators: Mars & Murrie. The candy was officially trademarked in 1950.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Created with ❤️ for M&M cookies. Sweet moments, colorful memories.</p>
+    </footer>
+
+</body>
+</html>
